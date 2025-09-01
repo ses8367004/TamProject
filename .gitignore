@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+.gradle/
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+
+# APK/AAB/keystore는 절대 커밋하지 않기
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#000000"
+        app:title="Attack Pathway 조회"
+        app:titleTextColor="#FFFFFF"
+        app:navigationIcon="@drawable/ic_arrow_back_black_24dp" />
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="20dp">
+
+            <!-- Pathway Number -->
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Attack Pathway Number"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#000000" />
+            <TextView
+                android:id="@+id/tvPathwayNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#EEEEEE"
+                android:padding="10dp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Attack Vector -->
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Attack Vector"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#000000" />
+            <Spinner
+                android:id="@+id/spinnerAttackVector"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:enabled="false" />
+
+            <!-- Physical Interface -->
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Physical Interface"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#000000" />
+            <Spinner
+                android:id="@+id/spinnerPhysicalInterface"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:enabled="false" />
+
+            <!-- Communications Protocol -->
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Communications Protocol"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#000000" />
+            <Spinner
+                android:id="@+id/spinnerProtocol"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:enabled="false" />
+
+            <!-- Logical Ports -->
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Available Logical Port Numbers"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#000000" />
+            <EditText
+                android:id="@+id/etLogicalPorts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:padding="10dp"
+                android:enabled="false"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Interface ID -->
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Interface ID"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#000000" />
+            <TextView
+                android:id="@+id/tvInterfaceId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#EEEEEE"
+                android:padding="10dp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Interfacing Connections -->
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Interfacing Connections"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#000000" />
+            <EditText
+                android:id="@+id/etInterfacingConn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textMultiLine"
+                android:minLines="2"
+                android:gravity="top"
+                android:padding="10dp"
+                android:enabled="false"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Description -->
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Attack Pathway Description"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#000000" />
+            <EditText
+                android:id="@+id/etPathwayDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textMultiLine"
+                android:minLines="4"
+                android:gravity="top"
+                android:padding="10dp"
+                android:enabled="false"
+                android:layout_marginBottom="24dp" />
+
+            <!-- 버튼 영역 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="end">
+
+                <Button
+                    android:id="@+id/btnPrev"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="이전"
+                    android:background="@drawable/rounded_button_filled"
+                    android:textColor="#FFFFFF"
+                    android:padding="12dp"
+                    android:visibility="gone" />
+
+                <!-- 간격 -->
+                <View
+                    android:layout_width="8dp"
+                    android:layout_height="wrap_content" />
+
+                <Button
+                    android:id="@+id/btnNext"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="다음"
+                    android:background="@drawable/rounded_button_filled"
+                    android:textColor="#FFFFFF"
+                    android:padding="12dp" />
+
+                <View android:layout_width="12dp"
+                    android:layout_height="wrap_content" />
+
+                <Button
+                    android:id="@+id/btnComplete"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="조회 완료"
+                    android:background="@drawable/rounded_button_filled"
+                    android:textColor="#FFFFFF"
+                    android:padding="12dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

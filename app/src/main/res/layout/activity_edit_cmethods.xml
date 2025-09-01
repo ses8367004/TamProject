@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#000000"
+        app:title="C Methods 수정"
+        app:titleTextColor="#FFFFFF"
+        app:navigationIcon="@drawable/ic_arrow_back_black_24dp" />
+
+    <ScrollView
+        android:id="@+id/scrollRoot"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#F9F9F9">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:text="CMID"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/LabelStyle" />
+            <Spinner
+                android:id="@+id/spinnerCmid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:text="Method Type"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/LabelStyle" />
+            <EditText
+                android:id="@+id/etMethodType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:enabled="false"
+                style="@style/ReadonlyStyle" />
+
+            <TextView
+                android:text="CMID Description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/LabelStyle" />
+            <EditText
+                android:id="@+id/etCmidDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:enabled="false"
+                style="@style/ReadonlyStyle" />
+
+            <TextView
+                android:text="Implementation Detailed Description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/LabelStyle" />
+            <EditText
+                android:id="@+id/etDetailDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/InputStyle" />
+
+            <TextView
+                android:text="Division of Responsibility"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/LabelStyle" />
+            <Spinner
+                android:id="@+id/spinnerResponsibility"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:text="Logical Port Blocking"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/LabelStyle" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/group_box">
+                <TextView
+                    android:text="Blocked (BL)"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <EditText
+                    android:id="@+id/etBlocked"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/InputStyle" />
+
+                <TextView
+                    android:text="Allowed (AL)"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <EditText
+                    android:id="@+id/etAllowed"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/InputStyle" />
+            </LinearLayout>
+
+            <TextView
+                android:text="Control Method Implementation"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/LabelStyle" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/group_box">
+                <TextView
+                    android:text="Implementation Type"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <Spinner
+                    android:id="@+id/spinnerImplType"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/SpinnerStyle" />
+
+                <TextView
+                    android:text="Protect"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <Spinner
+                    android:id="@+id/spinnerProtect"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/SpinnerStyle" />
+
+                <TextView
+                    android:text="Detect"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <Spinner
+                    android:id="@+id/spinnerDetect"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/SpinnerStyle" />
+
+                <TextView
+                    android:text="Respond &amp; Recover"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <Spinner
+                    android:id="@+id/spinnerRespond"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/SpinnerStyle" />
+            </LinearLayout>
+
+            <TextView
+                android:text="Control Method Exploit Difficulty"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/LabelStyle" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/group_box">
+                <TextView
+                    android:text="Configuration"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <Spinner
+                    android:id="@+id/spinnerConfig"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/SpinnerStyle" />
+
+                <TextView
+                    android:text="Information"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <Spinner
+                    android:id="@+id/spinnerInfo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/SpinnerStyle" />
+
+                <TextView
+                    android:text="Authentication"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <Spinner
+                    android:id="@+id/spinnerAuth"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/SpinnerStyle" />
+
+                <TextView
+                    android:text="Persistence"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <Spinner
+                    android:id="@+id/spinnerPersistence"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/SpinnerStyle" />
+
+                <CheckBox
+                    android:id="@+id/cbTrigger"
+                    android:text="Trigger Review"
+                    android:layout_marginTop="12dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <LinearLayout
+                    android:id="@+id/layoutReviewDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:text="Date of Last Review"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        style="@style/LabelStyle" />
+                    <EditText
+                        android:id="@+id/etReviewDate"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        style="@style/InputStyle" />
+                </LinearLayout>
+
+                <TextView
+                    android:text="Review Frequency"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <TextView
+                    android:id="@+id/tvReviewFrequency"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/ReadonlyStyle" />
+
+                <TextView
+                    android:text="Review Current"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <TextView
+                    android:id="@+id/tvReviewCurrent"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/ReadonlyStyle" />
+
+            </LinearLayout>
+
+            <TextView
+                android:text="Security Effectiveness Score"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/LabelStyle" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/group_box">
+
+                <TextView
+                    android:text="Protect"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <TextView
+                    android:id="@+id/tvEffectivenessProtect"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/ReadonlyStyle" />
+
+                <TextView
+                    android:text="Detect"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <TextView
+                    android:id="@+id/tvEffectivenessDetect"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/ReadonlyStyle" />
+
+                <TextView
+                    android:text="Respond &amp; Recover"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <TextView
+                    android:id="@+id/tvEffectivenessRespond"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/ReadonlyStyle" />
+
+            </LinearLayout>
+
+            <TextView
+                android:text="Implementation Burden"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/LabelStyle" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/group_box">
+                <TextView
+                    android:text="Initial"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <Spinner
+                    android:id="@+id/spinnerInitial"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/SpinnerStyle" />
+
+                <TextView
+                    android:text="O&amp;M"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <Spinner
+                    android:id="@+id/spinnerOM"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/SpinnerStyle" />
+
+                <TextView
+                    android:text="Value"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <TextView
+                    android:id="@+id/tvValue"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/ReadonlyStyle" />
+
+                <TextView
+                    android:text="Burden"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <TextView
+                    android:id="@+id/tvBurden"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/ReadonlyStyle" />
+            </LinearLayout>
+
+            <TextView
+                android:text="Method Efficacy"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/LabelStyle" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/group_box">
+                <TextView
+                    android:text="Protect"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <TextView
+                    android:id="@+id/tvEfficacyProtect"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/ReadonlyStyle" />
+
+                <TextView
+                    android:text="Detect"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <TextView
+                    android:id="@+id/tvEfficacyDetect"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/ReadonlyStyle" />
+
+                <TextView
+                    android:text="Respond &amp; Recover"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/LabelStyle" />
+                <TextView
+                    android:id="@+id/tvEfficacyRespond"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/ReadonlyStyle" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="end"
+                android:id="@+id/navigationLayout">
+
+                <Button
+                    android:id="@+id/btnPrevious"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="이전"
+                    android:visibility="gone"
+                    android:background="@drawable/rounded_button_filled"/>
+
+                <View android:layout_width="8dp" android:layout_height="wrap_content" />
+
+                <Button
+                    android:id="@+id/btnNext"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="다음"
+                    android:visibility="visible"
+                    android:background="@drawable/rounded_button_filled"/>
+
+                <View android:layout_width="8dp" android:layout_height="wrap_content" />
+
+                <Button
+                    android:id="@+id/btnAdd"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="추가"
+                    android:visibility="gone"
+                    android:background="@drawable/rounded_button_filled"/>
+
+                <View android:layout_width="8dp" android:layout_height="wrap_content" />
+
+                <Button
+                    android:id="@+id/btnSave"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="수정 완료"
+                    android:visibility="gone"
+                    android:background="@drawable/rounded_button_filled"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

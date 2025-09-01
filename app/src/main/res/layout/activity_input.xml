@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#000000"
+        app:navigationIcon="@drawable/ic_arrow_back_black_24dp"
+        app:title="생성"
+        app:titleTextColor="#FFFFFF" />
+
+    <EditText
+        android:id="@+id/editUserId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="User ID 입력"
+        android:layout_margin="16dp"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"/>
+
+    <Button
+        android:id="@+id/btnAddUser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="User ID 추가"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/rounded_button_filled" />
+
+    <Button
+        android:id="@+id/btnContinueUser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="이어쓰기"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/rounded_button_filled"
+        android:textColor="#FFFFFF"
+        android:visibility="gone" />
+
+</LinearLayout>

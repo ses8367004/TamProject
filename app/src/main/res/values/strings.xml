@@ -1,0 +1,223 @@
+<resources>
+    <string name="app_name">TamProject</string>
+    <string-array name="email_domains">
+        <item>naver.com</item>
+        <item>gmail.com</item>
+        <item>daum.net</item>
+        <item>hanmail.net</item>
+        <item>직접 입력</item>
+    </string-array>
+
+    <string name="choose_attack_vector">Attack Vector 선택</string>
+        <string-array name="attack_vector_items">
+            <item>Direct Physical Access</item>
+            <item>Direct Network Access</item>
+            <item>Wireless Network Capability</item>
+            <item>Supply Chain</item>
+            <item>Poartable Media&amp;Equipment</item>
+        </string-array>
+
+    <string name="choose_physical_interface">Attack Vector 선택</string>
+    <string-array name="physical_interface_items">
+        <item>None</item>
+        <item>Analog Terminals/Cables</item>
+        <item>Faceplate Knob or Button</item>
+        <item>Faceplate Touch Screen</item>
+        <item>KVM</item>
+        <item>USB</item>
+        <item>SD Card</item>
+        <item>CF Card</item>
+        <item>Dip Switches</item>
+        <item>IEEE 1149x</item>
+        <item>Jumpers</item>
+        <item>RJ-45</item>
+        <item>RS-232 Port</item>
+        <item>RS-232 Terminals</item>
+        <item>RS-485 Port</item>
+        <item>RS-485 Terminals</item>
+        <item>RAM</item>
+        <item>Keyboard/Mouse</item>
+        <item>Power Cable</item>
+    </string-array>
+
+    <string name="choose_spinner_protocol">Attack Vector 선택</string>
+    <string-array name="spinner_protocol_items">
+        <item>None</item>
+        <item>HART</item>
+        <item>Ethernet/IP</item>
+        <item>Foundation Fieldbus</item>
+        <item>Modbus</item>
+        <item>Modbus TCP</item>
+        <item>Operating System</item>
+        <item>Profibus</item>
+        <item>Profinet</item>
+        <item>PIO</item>
+        <item>TCP/IP</item>
+        <item>UDMA</item>
+        <item>UDP</item>
+        <item>USB</item>
+        <item>Multiple</item>
+        <item>JTAG</item>
+        <item>HTTP</item>
+        <item>HTTPS</item>
+        <item>FTP</item>
+        <item>NVMe</item>
+    </string-array>
+
+    <style name="LabelStyle">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">#333333</item>
+    </style>
+
+    <style name="ValueStyle">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">#444444</item>
+        <item name="android:paddingBottom">4dp</item>
+    </style>
+
+    <style name="EditStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:background">@android:drawable/editbox_background</item>
+    </style>
+
+    <style name="SpinnerStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <string-array name="exploit_category_items">
+        <item>선택</item>
+        <item>Component Enable/Disablement-Immediate</item>
+        <item>Component Disable-Delayed</item>
+        <item>Denial of Service(DOS)</item>
+        <item>Malware</item>
+        <item>Operational Process Data</item>
+        <item>Oem Defined Program/Configuration Data</item>
+        <item>User Defined Program/Configuration Data</item>
+        <item>Security Operational Data</item>
+        <item>OEM Defined Security Program/Configuration Data</item>
+        <item>User Defined Security Program/Configuration Data</item>
+    </string-array>
+
+    <string-array name="exploit_type_items">
+        <item>선택</item>
+        <item>Theft</item>
+        <item>Alteration</item>
+    </string-array>
+
+    <string-array name="data_state_items">
+        <item>선택</item>
+        <item>In Transit</item>
+        <item>At Rest</item>
+    </string-array>
+
+    <style name="ReadonlyStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">#EEEEEE</item>
+        <item name="android:textColor">#555555</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:focusable">false</item>
+        <item name="android:clickable">false</item>
+    </style>
+
+    <style name="InputStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">#FFFFFF</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:padding">10dp</item>
+    </style>
+
+    <string-array name="cmid_placeholder">
+        <item>선택</item>
+        <item>C01-M-01</item>
+        <item>C01-M-02</item>
+        <item>C01-M-03</item>
+        <item>C01-M-04</item>
+        <item>C01-M-05</item>
+        <item>C01-M-06</item>
+        <item>C01-M-07</item>
+        <item>C01-M-08</item>
+        <item>C01-M-09</item>
+        <item>C01-M-10</item>
+        <item>C01-M-11</item>
+        <item>C01-M-12</item>
+        <item>C01-M-13</item>
+        <item>C01-M-14</item>
+        <item>C01-M-15</item>
+        <item>C01-M-16</item>
+        <item>C01-M-17</item>
+        <item>C01-M-18</item>
+    </string-array>
+
+    <string-array name="responsibility_items">
+        <item>Buyer</item>
+        <item>Supplier</item>
+        <item>Shared</item>
+    </string-array>
+
+    <string-array name="impl_type_items">
+        <item>Administrative</item>
+        <item>Operational</item>
+        <item>Technical</item>
+    </string-array>
+
+    <string-array name="pdr_level_items">
+        <item>None</item>
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+    </string-array>
+
+    <string-array name="config_level_items">
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+    </string-array>
+
+    <string-array name="info_level_items">
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+    </string-array>
+
+    <string-array name="auth_level_items">
+        <item>0</item>
+        <item>1</item>
+        <item>2+</item>
+    </string-array>
+
+    <string-array name="persistence_level_items">
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+    </string-array>
+
+    <string-array name="burden_level_items">
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+        <item>Conflict</item>
+    </string-array>
+
+    <string-array name="target_level_items">
+        <item>선택</item>
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+    </string-array>
+
+    <string-array name="cm_function_items">
+        <item>선택</item>
+        <item>Protect</item>
+        <item>Detect</item>
+        <item>R/R</item>
+    </string-array>
+
+
+</resources>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="회원가입"
+        android:textStyle="bold"
+        android:textSize="24sp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="아이디" />
+    <EditText
+        android:id="@+id/editRegisterId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/edittext_border"
+        android:padding="12dp" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="비밀번호" />
+    <EditText
+        android:id="@+id/editRegisterPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPassword"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/edittext_border"
+        android:padding="12dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="비밀번호 확인" />
+    <EditText
+        android:id="@+id/editRegisterPasswordCheck"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPassword"
+        android:background="@drawable/edittext_border"
+        android:layout_marginBottom="12dp"
+        android:padding="12dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="이름" />
+    <EditText
+        android:id="@+id/editRegisterName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/edittext_border"
+        android:layout_marginBottom="12dp"
+        android:inputType="textPersonName"
+        android:padding="12dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="생년월일" />
+    <EditText
+        android:id="@+id/editRegisterBirth"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="생년월일 (예: 19990101)"
+        android:inputType="number"
+        android:background="@drawable/edittext_border"
+        android:layout_marginBottom="12dp"
+        android:padding="12dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="이메일" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:orientation="horizontal"
+        android:background="@drawable/edittext_border"
+        android:padding="12dp"
+        android:gravity="center_vertical">
+
+        <EditText
+            android:id="@+id/editEmailId"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="이메일 ID"
+            android:background="@null"
+            android:padding="0dp"
+            android:layout_marginEnd="4dp"
+            android:inputType="textEmailAddress" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@" />
+
+        <EditText
+            android:id="@+id/editEmailDomain"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="도메인 입력"
+            android:background="@null"
+            android:padding="0dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:inputType="textEmailAddress" />
+
+        <Spinner
+            android:id="@+id/spinnerEmail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:entries="@array/email_domains"
+            android:popupBackground="#FFFFFF"
+            android:layout_marginStart="4dp" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/editEmailDomainCustom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="도메인 직접 입력 (예: example.com)"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/edittext_border"
+        android:padding="12dp"
+        android:visibility="gone" />
+    <Button
+        android:id="@+id/btnRegisterSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="가입하기"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#AFCBFF"
+        android:background="@drawable/rounded_button_filled"
+        android:padding="12dp"/>
+</LinearLayout>

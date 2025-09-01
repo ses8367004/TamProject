@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.TamProject" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 상태바 색상 지정 -->
+        <item name="android:statusBarColor">#000000</item>
+
+        <!-- 상태바 아이콘 색상 흰색으로 유지 -->
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- 필요한 기본 색상도 함께 설정 가능 -->
+        <item name="colorPrimary">#000000</item>
+        <item name="colorPrimaryVariant">#000000</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+    </style>
+
+    <style name="Theme.TamProject" parent="Base.Theme.TamProject" />
+</resources>

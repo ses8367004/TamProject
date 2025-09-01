@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TamProject"
+        tools:targetApi="31">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".HomeActivity" />
+        <activity android:name=".ViewActivity" />
+        <activity android:name=".RegisterActivity" />
+        <activity android:name=".FindAccountActivity" />
+        <activity android:name=".FindIdActivity" />
+        <activity android:name=".FindPasswordActivity" />
+        <activity android:name=".WriteActivity" />
+        <activity android:name=".EditActivity" />
+        <activity android:name=".AttackPathwayActivity" />
+        <activity android:name=".ExploitSequenceActivity" />
+        <activity android:name=".AllocateMethodsActivity" />
+        <activity android:name=".MethodsActivity" />
+        <activity android:name=".CsdsListActivity" />
+        <activity android:name=".InputActivity" />
+        <activity android:name=".EditHomeActivity" />
+        <activity android:name=".DeleteHomeActivity" />
+        <activity android:name=".EditAttackPathwayActivity" />
+        <activity android:name=".ViewAttackPathwayActivity"/>
+        <activity android:name=".EditExploitsequenceActivity" />
+        <activity android:name=".ViewExploitSequenceActivity" />
+        <activity android:name=".CmethodsActivity" />
+        <activity android:name=".EditCmethodsActivity" />
+        <activity android:name=".ViewCmethodsActivity" />
+        <activity android:name=".EditAllocatemethodsActivity" />
+        <activity android:name=".ViewAllocatemethodsActivity" />
+        <activity android:name=".EditMethodsActivity" />
+        <activity android:name=".ViewMethodsActivity" />
+    </application>
+
+</manifest>
